@@ -1,0 +1,7 @@
+# Druckdateien liegen auf MakerWorld / print files are on MakerWorld
+*.stl
+*.3mf
+*.gcode
+*.step
+__pycache__/
+ausgabe/
